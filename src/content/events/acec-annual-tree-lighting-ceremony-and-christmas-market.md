@@ -21,6 +21,5 @@ ageGroup:
   - Teens
   - Young Adults
   - 21+
-  - All Ages
 ---
 Join us for the Armenian Cultural and Educational Center's 3rd Annual Tree Lighting Ceremony & Christmas Market in Watertown, Massachusetts. This festive, family-friendly event encourages community members of all ages to celebrate the holiday season together and support local vendors. There will be live music, a special children's corner to keep the young ones entertained, and the opportunity to create meaningful memories as you celebrate both community and creativity.
