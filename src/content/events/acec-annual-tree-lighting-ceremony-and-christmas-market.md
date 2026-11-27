@@ -1,6 +1,6 @@
 ---
-title: "The Armenian Cultural and Educational Center Annual Tree Lighting Ceremony & Christmas Market"
-seoTitle: "The Armenian Cultural and Educational Center Annual Tree Lighting Ceremony & Christmas Market"
+title: "The Armenian Cultural and Educational Center's 3rd Annual Tree Lighting Ceremony & Christmas Market"
+seoTitle: "The Armenian Cultural and Educational Center's 3rd Annual Tree Lighting Ceremony & Christmas Market"
 seoDescription: "ACEC's Annual Christmas Market serves as a special gathering where local small businesses and vendors sell holiday gifts, seasonal home decor, handmade goods, and more plus live music and family-friendly holiday activities. The Christmas market opens at 11:00AM, the Tree Lighting Ceremony begins at 5:30PM, and a visit from the North Pole arrives at 6:00PM."
 description: "ACEC's Annual Christmas Market serves as a special gathering where you can support local small businesses and vendors who sell holiday gifts, seasonal home decor, handmade goods, and more plus live music and family-friendly holiday activities and entertainment. The Christmas market opens at 11:00AM, the Tree Lighting Ceremony begins at 5:30PM, and a visit from the North Pole arrives at 6:00PM."
 date: 5 December 2026
