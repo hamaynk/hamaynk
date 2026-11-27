@@ -14,10 +14,13 @@ organizers: Armenian Cultural and Education Center
 eventUrl: https://armenianweekly.com/2026/11/02/acec-to-host-third-tree-lighting-featuring-a-holiday-market/
 interests:
   - Causes
-  - Culture
   - Social
   - Arts
 ageGroup:
+  - Kids
+  - Teens
+  - Young Adults
+  - 21+
   - All Ages
 ---
-Join us for the 3rd Armenian Cultural and Educational Center Annual Tree Lighting Ceremony & Christmas Market in Watertown, Massachusetts. This festive, family-friendly event encourages community members of all ages to celebrate the holiday season together and support local vendors. There will be live music, a special children's corner to keep the young ones entertained, and the opportunity to create meaningful memories as you celebrate both community and creativity.
+Join us for the Armenian Cultural and Educational Center's 3rd Annual Tree Lighting Ceremony & Christmas Market in Watertown, Massachusetts. This festive, family-friendly event encourages community members of all ages to celebrate the holiday season together and support local vendors. There will be live music, a special children's corner to keep the young ones entertained, and the opportunity to create meaningful memories as you celebrate both community and creativity.
