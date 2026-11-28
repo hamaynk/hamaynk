@@ -13,7 +13,7 @@ price: $75 for ages 5-12, $150 for ages 13+
 organizers: St. James Armenian Church
 eventUrl: https://www.instagram.com/p/DfSt2FxpjI_/?lqvp=MTMyd2xta2o4bHdlNA==
 interests:
-  - Music
+  - Arts
   - Social
 ageGroup:
   - Kids
